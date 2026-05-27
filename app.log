@@ -24,3 +24,28 @@
 2026-05-12 16:32:40,527 - INFO - Tarefa concluída: a85dea0a-104d-4ab2-85ff-8dc32e00b432
 2026-05-12 16:32:46,134 - INFO - Listando tarefas
 2026-05-12 17:40:54,884 - INFO - Listando tarefas
+2026-05-20 18:30:51,622 - INFO - Criando tarefa: string2
+2026-05-20 18:30:51,639 - INFO - Tarefa criada com ID: 6ccbb98b-1d63-4f9b-8bd7-84c59ab32944
+2026-05-20 18:30:57,064 - INFO - Criando tarefa: string3
+2026-05-20 18:30:57,076 - INFO - Tarefa criada com ID: 8514c5e8-f41e-4bfd-8503-97ed25db2c31
+2026-05-20 18:31:02,329 - INFO - Criando tarefa: string4
+2026-05-20 18:31:02,341 - INFO - Tarefa criada com ID: 79cc0a40-3e99-472b-9b59-0bc70c59f21d
+2026-05-20 18:31:05,266 - INFO - Listando tarefas
+2026-05-20 18:31:34,216 - INFO - Buscando tarefa ID: a85dea0a-104d-4ab2-85ff-8dc32e00b432
+2026-05-20 18:31:56,349 - INFO - Buscando tarefa ID: 28680e3e-83ef-4aec-916c-b203d1e966ad
+2026-05-20 18:32:01,276 - INFO - Buscando tarefa ID: 28680e3e-83ef-4aec-916c-b203de966ad
+2026-05-20 18:32:01,276 - WARNING - Tarefa não encontrada: 28680e3e-83ef-4aec-916c-b203de966ad
+2026-05-20 18:32:20,444 - INFO - Atualizando tarefa: 28680e3e-83ef-4aec-916c-b203d1e966ad
+2026-05-20 18:32:20,457 - INFO - Tarefa atualizada: 28680e3e-83ef-4aec-916c-b203d1e966ad
+2026-05-20 18:32:36,542 - INFO - Deletando tarefa: 28680e3e-83ef-4aec-916c-b203d1e966ad
+2026-05-20 18:32:36,554 - INFO - Tarefa deletada: 28680e3e-83ef-4aec-916c-b203d1e966ad
+2026-05-20 18:32:41,458 - INFO - Deletando tarefa: 28680e3e-83ef-4aec-916c-b203d1e966ad
+2026-05-20 18:32:41,459 - WARNING - Tarefa não encontrada para deleção: 28680e3e-83ef-4aec-916c-b203d1e966ad
+2026-05-20 18:32:53,898 - INFO - Concluindo tarefa: 28680e3e-83ef-4aec-916c-b203d1e966ad
+2026-05-20 18:32:53,899 - WARNING - Tarefa não encontrada: 28680e3e-83ef-4aec-916c-b203d1e966ad
+2026-05-20 18:33:02,137 - INFO - Listando tarefas
+2026-05-20 18:33:20,405 - INFO - Concluindo tarefa: 79cc0a40-3e99-472b-9b59-0bc70c59f21d
+2026-05-20 18:33:20,418 - INFO - Tarefa concluída: 79cc0a40-3e99-472b-9b59-0bc70c59f21d
+2026-05-20 18:33:38,144 - INFO - Listando tarefas
+2026-05-20 18:33:48,319 - INFO - Concluindo tarefa: 79cc0a40-3e99-472b-9b59-0bc70c59f21d
+2026-05-20 18:33:48,320 - INFO - Tarefa concluída: 79cc0a40-3e99-472b-9b59-0bc70c59f21d

@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+
+  background-image: url("./assets/background.gif");
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+
+  background-attachment: fixed;
+}
+
+.container {
+
+  width: 700px;
+
+  margin: 50px auto;
+}
+
+.topo {
+
+  background: #0b1023;
+
+  padding: 30px;
+
+  border-radius: 12px;
+
+  border: 1px solid #00bfff;
+
+  box-shadow:
+    0 0 10px #00bfff,
+    0 0 30px #00bfff44;
+}
+
+.topo h1 {
+
+  text-align: center;
+
+  margin-bottom: 30px;
+
+  color: #00bfff;
+
+  text-shadow:
+    0 0 5px #00bfff,
+    0 0 20px #00bfff;
+}
+
+.form {
+
+  display: flex;
+
+  gap: 10px;
+}
+
+.form input {
+
+  flex: 1;
+
+  padding: 15px;
+
+  background: #050816;
+
+  border: 1px solid #00bfff;
+
+  color: white;
+
+  border-radius: 8px;
+}
+
+.form input:focus {
+
+  outline: none;
+
+  box-shadow:
+    0 0 10px #00bfff;
+}
+
+.form button {
+
+  padding: 15px;
+
+  background: #00bfff;
+
+  color: black;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.form button:hover {
+
+  box-shadow:
+    0 0 15px #00bfff,
+    0 0 30px #00bfff;
+}
+
+.lista {
+
+  margin-top: 30px;
+}
+
+.card {
+
+  background: #0b1023;
+
+  border: 1px solid #00bfff;
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  margin-bottom: 15px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  box-shadow:
+    0 0 10px #00bfff22;
+}
+
+.esquerda {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+}
+
+.esquerda span {
+
+  color: white;
+}
+
+.acoes {
+
+  display: flex;
+
+  gap: 10px;
+}
+
+.acoes button {
+
+  background: transparent;
+
+  border: none;
+
+  cursor: pointer;
+
+  font-size: 18px;
+
+  transition: 0.3s;
+}
+
+.acoes button:hover {
+
+  transform: scale(1.2);
+}
